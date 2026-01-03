@@ -1,0 +1,20 @@
+section: screens
+    SERVER_HOSTNAME:
+    CLIENT_HOSTNAME:
+end
+
+section: links
+    SERVER_HOSTNAME:
+        right = CLIENT_HOSTNAME
+    CLIENT_HOSTNAME:
+        left = SERVER_HOSTNAME
+end
+
+section: options
+    relativeMouseMoves = false
+    screenSaverSync = true
+    win32KeepForeground = false
+    clipboardSharing = true
+    switchCorners = none 
+    switchCornerSize = 0
+end
